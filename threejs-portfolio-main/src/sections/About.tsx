@@ -1,22 +1,8 @@
-import { useState } from "react";
 import Globe from "react-globe.gl";
 
 import { Button } from "../components/Button";
-import { links } from "../constants";
 
 export const About = () => {
-  const [hasCopied, setHasCopied] = useState(false);
-
-  const handleCopy = () => {
-    void navigator.clipboard.writeText(links.contactEmail);
-
-    setHasCopied(true);
-
-    setTimeout(() => {
-      setHasCopied(false);
-    }, 2000);
-  };
-
   return (
     <section className="c-space my-20" id="about">
       <div className="grid h-full grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3 xl:grid-rows-6">
@@ -126,16 +112,6 @@ export const About = () => {
               </p>
 
               <p className="grid-subtext text-center">@ikanbrave2007</p>
-              {/* <div className="copy-container">
-                <Button onClick={handleCopy} containerClass="w-full">
-                  <img
-                    src={hasCopied ? "/assets/tick.svg" : "/assets/copy.svg"}
-                    alt={hasCopied ? "Check" : "Copy"}
-                    className="size-5"
-                  />
-                  {hasCopied ? "Copied to clipboard" : "Copy Email"}
-                </Button>
-              </div> */}
             </div>
           </div>
         </div>
