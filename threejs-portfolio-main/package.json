@@ -12,11 +12,7 @@
     "format": "prettier --check .",
     "format:fix": "prettier --write ."
   },
-  "author": {
-    "name": "Sanidhya Kumar Verma",
-    "email": "sanidhya.verma12345@gmail.com",
-    "url": "https://github.com/sanidhyy"
-  },
+  "author": "Sanidhya Kumar Verma <sanidhya.verma12345@gmail.com> (https://github.com/sanidhyy)",
   "description": "Modern UI/UX Portfolio using React and Three.js",
   "keywords": [
     "reactjs",
@@ -48,7 +44,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sanidhyy/threejs-portfolio.git"
+    "url": "git+https://github.com/sanidhyy/threejs-portfolio.git"
   },
   "homepage": "https://github.com/sanidhyy/threejs-portfolio#readme",
   "bugs": {
@@ -100,5 +96,6 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.35.1",
     "vite": "^7.0.2"
-  }
+  },
+  "main": "eslint.config.js"
 }
